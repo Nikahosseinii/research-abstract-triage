@@ -1,0 +1,13 @@
+id,label,text
+ai1,active inference,An agent updates beliefs about hidden states and selects actions to minimise expected free energy.
+ai2,active inference,A robot uses prediction errors and a generative world model to choose observations that reduce uncertainty.
+ai3,active inference,We study perception and action under a variational free energy principle in a simulated environment.
+gm1,generative modeling,A denoising diffusion network synthesises samples by reversing a learned noise process.
+gm2,generative modeling,We train a variational autoencoder to sample new examples from a latent distribution.
+gm3,generative modeling,An autoregressive decoder learns a probability distribution over sequences and generates novel text.
+cv1,computer vision,A neural network segments objects in camera images using pixel-level annotations.
+cv2,computer vision,We estimate three-dimensional pose from a sequence of RGB frames.
+cv3,computer vision,The method detects small defects in photographs using a convolutional image encoder.
+rl1,reinforcement learning,An agent learns a policy from rewards collected while interacting with a simulator.
+rl2,reinforcement learning,We optimise a value function to select actions that maximise cumulative return.
+rl3,reinforcement learning,A policy gradient algorithm improves control by trial and error using reward feedback.

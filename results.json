@@ -1,0 +1,311 @@
+{
+  "dataset": "evaluation.csv (synthetic)",
+  "model": "cross-encoder/nli-distilroberta-base",
+  "revision": "b14d131f9d32668a5e6a982729b57ff6ed5dfcbd",
+  "torch": "2.11.0+cpu",
+  "transformers": "4.57.3",
+  "templates": [
+    "This research is about {}.",
+    "The main topic of this abstract is {}."
+  ],
+  "n": 12,
+  "correct": 3,
+  "accuracy": 0.25,
+  "template_disagreements": 2,
+  "by_class": {
+    "active inference": {
+      "correct": 1,
+      "total": 3
+    },
+    "generative modeling": {
+      "correct": 1,
+      "total": 3
+    },
+    "computer vision": {
+      "correct": 0,
+      "total": 3
+    },
+    "reinforcement learning": {
+      "correct": 1,
+      "total": 3
+    }
+  },
+  "cases": [
+    {
+      "id": "ai1",
+      "gold": "active inference",
+      "predicted": "active inference",
+      "template_tops": [
+        "active inference",
+        "active inference"
+      ],
+      "scores": [
+        {
+          "active inference": 0.37953248620033264,
+          "generative modeling": 0.2628316283226013,
+          "reinforcement learning": 0.2144521325826645,
+          "computer vision": 0.0036237945314496756
+        },
+        {
+          "active inference": 0.06710972636938095,
+          "reinforcement learning": 0.033541224896907806,
+          "generative modeling": 0.03304329141974449,
+          "computer vision": 0.0016747773624956608
+        }
+      ]
+    },
+    {
+      "id": "ai2",
+      "gold": "active inference",
+      "predicted": "generative modeling",
+      "template_tops": [
+        "generative modeling",
+        "generative modeling"
+      ],
+      "scores": [
+        {
+          "generative modeling": 0.9888114929199219,
+          "active inference": 0.859503448009491,
+          "reinforcement learning": 0.18375937640666962,
+          "computer vision": 0.0120071517303586
+        },
+        {
+          "generative modeling": 0.5897507667541504,
+          "active inference": 0.14517195522785187,
+          "reinforcement learning": 0.008873964659869671,
+          "computer vision": 0.002254554070532322
+        }
+      ]
+    },
+    {
+      "id": "ai3",
+      "gold": "active inference",
+      "predicted": "generative modeling",
+      "template_tops": [
+        "generative modeling",
+        "active inference"
+      ],
+      "scores": [
+        {
+          "generative modeling": 0.5834872722625732,
+          "active inference": 0.45349952578544617,
+          "reinforcement learning": 0.09306291490793228,
+          "computer vision": 0.009977029636502266
+        },
+        {
+          "active inference": 0.13155804574489594,
+          "generative modeling": 0.13104170560836792,
+          "reinforcement learning": 0.03493596985936165,
+          "computer vision": 0.002743510529398918
+        }
+      ]
+    },
+    {
+      "id": "gm1",
+      "gold": "generative modeling",
+      "predicted": "reinforcement learning",
+      "template_tops": [
+        "reinforcement learning",
+        "reinforcement learning"
+      ],
+      "scores": [
+        {
+          "reinforcement learning": 0.5108852386474609,
+          "generative modeling": 0.4409249424934387,
+          "active inference": 0.3437678813934326,
+          "computer vision": 0.02067595161497593
+        },
+        {
+          "reinforcement learning": 0.10016496479511261,
+          "generative modeling": 0.05001493915915489,
+          "active inference": 0.042989686131477356,
+          "computer vision": 0.004065089393407106
+        }
+      ]
+    },
+    {
+      "id": "gm2",
+      "gold": "generative modeling",
+      "predicted": "generative modeling",
+      "template_tops": [
+        "generative modeling",
+        "active inference"
+      ],
+      "scores": [
+        {
+          "generative modeling": 0.5142272114753723,
+          "active inference": 0.4005212187767029,
+          "reinforcement learning": 0.3788476288318634,
+          "computer vision": 0.04015716165304184
+        },
+        {
+          "active inference": 0.03967620059847832,
+          "generative modeling": 0.03174339607357979,
+          "reinforcement learning": 0.029978925362229347,
+          "computer vision": 0.002820127410814166
+        }
+      ]
+    },
+    {
+      "id": "gm3",
+      "gold": "generative modeling",
+      "predicted": "active inference",
+      "template_tops": [
+        "active inference",
+        "active inference"
+      ],
+      "scores": [
+        {
+          "active inference": 0.9065120220184326,
+          "reinforcement learning": 0.7020160555839539,
+          "generative modeling": 0.6101118326187134,
+          "computer vision": 0.16237562894821167
+        },
+        {
+          "active inference": 0.13809679448604584,
+          "reinforcement learning": 0.05416067689657211,
+          "generative modeling": 0.03776678815484047,
+          "computer vision": 0.005230891052633524
+        }
+      ]
+    },
+    {
+      "id": "cv1",
+      "gold": "computer vision",
+      "predicted": "active inference",
+      "template_tops": [
+        "active inference",
+        "active inference"
+      ],
+      "scores": [
+        {
+          "active inference": 0.8165941834449768,
+          "computer vision": 0.6757234930992126,
+          "generative modeling": 0.48722517490386963,
+          "reinforcement learning": 0.4734526574611664
+        },
+        {
+          "active inference": 0.18860867619514465,
+          "reinforcement learning": 0.0952426940202713,
+          "generative modeling": 0.060884881764650345,
+          "computer vision": 0.01764271780848503
+        }
+      ]
+    },
+    {
+      "id": "cv2",
+      "gold": "computer vision",
+      "predicted": "active inference",
+      "template_tops": [
+        "active inference",
+        "active inference"
+      ],
+      "scores": [
+        {
+          "active inference": 0.815144956111908,
+          "generative modeling": 0.5651750564575195,
+          "reinforcement learning": 0.2823958694934845,
+          "computer vision": 0.09813869744539261
+        },
+        {
+          "active inference": 0.14279338717460632,
+          "generative modeling": 0.13331769406795502,
+          "reinforcement learning": 0.07630027830600739,
+          "computer vision": 0.0037103418726474047
+        }
+      ]
+    },
+    {
+      "id": "cv3",
+      "gold": "computer vision",
+      "predicted": "active inference",
+      "template_tops": [
+        "active inference",
+        "active inference"
+      ],
+      "scores": [
+        {
+          "active inference": 0.7950486540794373,
+          "reinforcement learning": 0.4750761389732361,
+          "generative modeling": 0.4506435990333557,
+          "computer vision": 0.09678829461336136
+        },
+        {
+          "active inference": 0.12983348965644836,
+          "reinforcement learning": 0.053818438202142715,
+          "generative modeling": 0.03903195634484291,
+          "computer vision": 0.006385803688317537
+        }
+      ]
+    },
+    {
+      "id": "rl1",
+      "gold": "reinforcement learning",
+      "predicted": "reinforcement learning",
+      "template_tops": [
+        "reinforcement learning",
+        "reinforcement learning"
+      ],
+      "scores": [
+        {
+          "reinforcement learning": 0.5791752338409424,
+          "active inference": 0.4930616021156311,
+          "generative modeling": 0.29074805974960327,
+          "computer vision": 0.02742159180343151
+        },
+        {
+          "reinforcement learning": 0.16983968019485474,
+          "active inference": 0.14482375979423523,
+          "generative modeling": 0.028792375698685646,
+          "computer vision": 0.00492119463160634
+        }
+      ]
+    },
+    {
+      "id": "rl2",
+      "gold": "reinforcement learning",
+      "predicted": "generative modeling",
+      "template_tops": [
+        "generative modeling",
+        "generative modeling"
+      ],
+      "scores": [
+        {
+          "generative modeling": 0.5132225155830383,
+          "active inference": 0.2657049596309662,
+          "reinforcement learning": 0.08836519718170166,
+          "computer vision": 0.006241592578589916
+        },
+        {
+          "generative modeling": 0.05136179178953171,
+          "active inference": 0.027132738381624222,
+          "reinforcement learning": 0.015041306614875793,
+          "computer vision": 0.0020597053226083517
+        }
+      ]
+    },
+    {
+      "id": "rl3",
+      "gold": "reinforcement learning",
+      "predicted": "active inference",
+      "template_tops": [
+        "active inference",
+        "active inference"
+      ],
+      "scores": [
+        {
+          "active inference": 0.290237694978714,
+          "generative modeling": 0.2179449051618576,
+          "reinforcement learning": 0.06710033863782883,
+          "computer vision": 0.03550010174512863
+        },
+        {
+          "active inference": 0.01860012486577034,
+          "generative modeling": 0.008973260410130024,
+          "reinforcement learning": 0.006511042360216379,
+          "computer vision": 0.002479097805917263
+        }
+      ]
+    }
+  ]
+}
