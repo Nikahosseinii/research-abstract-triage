@@ -6,4 +6,4 @@ Use --self-test to check scoring logic with synthetic outputs; it is not a model
 The default uses cached model files only. --allow-download permits model files from Hugging Face.
 Dependencies: Python, transformers and PyTorch. Default model: cross-encoder/nli-distilroberta-base.
 Scores are not calibrated probabilities; labels and prompts affect results. Review outputs manually.
-No training or benchmark results are claimed. Model inference still needs an end-to-end test in the target environment.
+A CPU smoke test on the built-in example passed in the zf environment. No training or accuracy benchmark is claimed.
